@@ -1,0 +1,162 @@
+{
+  "src/client/Client.client.luau": {
+    "mtime": 1793802822.4236593,
+    "ast_hash": "410096cbd4b90c55178420387684ec57",
+    "semantic_hash": ""
+  },
+  "src/client/DetailView.luau": {
+    "mtime": 1793800237.628793,
+    "ast_hash": "478874531c6644e996e4471b8748f540",
+    "semantic_hash": ""
+  },
+  "src/client/FlagRenderer.luau": {
+    "mtime": 1793801934.5357146,
+    "ast_hash": "ded7f6a66fee19236be4f540a0351cec",
+    "semantic_hash": ""
+  },
+  "src/client/Icons.luau": {
+    "mtime": 1793800237.628793,
+    "ast_hash": "0af319bb421cd8ac40db34a73fed7f5f",
+    "semantic_hash": ""
+  },
+  "src/client/MapView.luau": {
+    "mtime": 1793800237.6298,
+    "ast_hash": "47a476bf456b795735028aac94c83f9f",
+    "semantic_hash": ""
+  },
+  "src/client/NationEntrance.luau": {
+    "mtime": 1793801986.92826,
+    "ast_hash": "3d6f5c0752d8caebabe013c6dda7845a",
+    "semantic_hash": ""
+  },
+  "src/client/NationMenu.luau": {
+    "mtime": 1793802822.4216778,
+    "ast_hash": "7754b0c4d8b2e7e0796bb56fe5ef3ec6",
+    "semantic_hash": ""
+  },
+  "src/client/Panels.luau": {
+    "mtime": 1793800237.6308022,
+    "ast_hash": "935c9183c84d1e2218436038ec432496",
+    "semantic_hash": ""
+  },
+  "src/client/Portraits.luau": {
+    "mtime": 1793802446.5019884,
+    "ast_hash": "37076531fc19e5079712a284658b5483",
+    "semantic_hash": ""
+  },
+  "src/first/Loading.client.luau": {
+    "mtime": 1793800237.6318014,
+    "ast_hash": "588e53e811c7bad813debbd3c35b2796",
+    "semantic_hash": ""
+  },
+  "src/server/GameServer.server.luau": {
+    "mtime": 1793800237.6328003,
+    "ast_hash": "c2b6bece285ecec1475d64c8d285efe9",
+    "semantic_hash": ""
+  },
+  "src/shared/Civ.luau": {
+    "mtime": 1793801949.9172676,
+    "ast_hash": "98cb713dd2ee0ae20afb838cd09c347d",
+    "semantic_hash": ""
+  },
+  "src/shared/CivData.luau": {
+    "mtime": 1793800237.6348,
+    "ast_hash": "3467fa79d253a03bd474495d82eee677",
+    "semantic_hash": ""
+  },
+  "src/shared/Config.luau": {
+    "mtime": 1793801949.9147077,
+    "ast_hash": "37ada4a825689742495e93a974e94472",
+    "semantic_hash": ""
+  },
+  "src/shared/NationProfiles.luau": {
+    "mtime": 1793802060.918524,
+    "ast_hash": "92ac90af15c5c0f3f5ff0c0142bcf2a7",
+    "semantic_hash": ""
+  },
+  "src/shared/Sim.luau": {
+    "mtime": 1793800237.6358013,
+    "ast_hash": "e551fac9e67a18d7ef7b566f0992ee26",
+    "semantic_hash": ""
+  },
+  "src/shared/WorldMap.luau": {
+    "mtime": 1793800237.6367998,
+    "ast_hash": "5a5a2c88174f0649f9128ba3a540815a",
+    "semantic_hash": ""
+  },
+  "tools/make_pdf.py": {
+    "mtime": 1793800237.655805,
+    "ast_hash": "03542a657334e485a2c466c06d52a02d",
+    "semantic_hash": ""
+  },
+  "tools/make_worldmap.py": {
+    "mtime": 1793800237.655805,
+    "ast_hash": "512e7d4a1c87ef98d48aa75ad97df025",
+    "semantic_hash": ""
+  },
+  "tools/nation_profiles_test.luau": {
+    "mtime": 1793802072.1477673,
+    "ast_hash": "d61c1e2355f9bc48b5d0e34fa63f54d1",
+    "semantic_hash": ""
+  },
+  "tools/render_test.luau": {
+    "mtime": 1793800237.6568053,
+    "ast_hash": "ca7a7daf4b7ae4a2070dfacabc98f38b",
+    "semantic_hash": ""
+  },
+  "tools/run_nation_profiles_test.sh": {
+    "mtime": 1793802060.9276872,
+    "ast_hash": "7ba64ab1827cf5195351f436e23a7867",
+    "semantic_hash": ""
+  },
+  "tools/run_render_test.sh": {
+    "mtime": 1793800237.6568053,
+    "ast_hash": "40ba10bebccb835e6e9bad58a5429e85",
+    "semantic_hash": ""
+  },
+  "tools/run_tests.sh": {
+    "mtime": 1793800237.6578033,
+    "ast_hash": "07f73c561cd18bde2a328217255e7e5b",
+    "semantic_hash": ""
+  },
+  "tools/sim_test.luau": {
+    "mtime": 1793800237.6578033,
+    "ast_hash": "0d96345ed9eb34a7b967409b5840f674",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1793800237.624121,
+    "ast_hash": "fd15decc1632c078cf077debc8539f12",
+    "semantic_hash": ""
+  },
+  "docs/decisions.md": {
+    "mtime": 1793802949.694298,
+    "ast_hash": "6f9bf8cad10996320648270af770f7a2",
+    "semantic_hash": ""
+  },
+  "docs/knowledge/business-rules.md": {
+    "mtime": 1793802949.6912947,
+    "ast_hash": "31d3096d23dc76fbf31b9997c8d13dbb",
+    "semantic_hash": ""
+  },
+  "docs/knowledge/errors-aprendidos.md": {
+    "mtime": 1793802949.6932974,
+    "ast_hash": "428b7dd961ef8d19ec05f6f93d37f217",
+    "semantic_hash": ""
+  },
+  "docs/knowledge/patterns.md": {
+    "mtime": 1793802949.692296,
+    "ast_hash": "bcc9e610fc97e758c7d65fc84b23c9ac",
+    "semantic_hash": ""
+  },
+  "docs/tasks/001-selecao-paises.md": {
+    "mtime": 1793802949.6912947,
+    "ast_hash": "06dc81e37bd7276d41e3ad76eefc9218",
+    "semantic_hash": ""
+  },
+  "docs/Melhorias_Propostas.pdf": {
+    "mtime": 1793800237.6261363,
+    "ast_hash": "1ee25f6b9a8ff2a94cd753a023ef23e4",
+    "semantic_hash": ""
+  }
+}

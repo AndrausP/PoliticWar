@@ -1,0 +1,3854 @@
+{
+  "nodes": [
+    {
+      "id": "src_client_client_client",
+      "label": "Client.client.luau",
+      "file_type": "code",
+      "source_file": "src/client/Client.client.luau",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_client_client_loadstep",
+      "label": "loadStep()",
+      "file_type": "code",
+      "source_file": "src/client/Client.client.luau",
+      "source_location": "L12",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_client_client_updatearmycard",
+      "label": "updateArmyCard()",
+      "file_type": "code",
+      "source_file": "src/client/Client.client.luau",
+      "source_location": "L1402",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_client_client_charcard",
+      "label": "charCard()",
+      "file_type": "code",
+      "source_file": "src/client/Client.client.luau",
+      "source_location": "L1457",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_client_client_updatecharacters",
+      "label": "updateCharacters()",
+      "file_type": "code",
+      "source_file": "src/client/Client.client.luau",
+      "source_location": "L1472",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_client_client_drawroute",
+      "label": "drawRoute()",
+      "file_type": "code",
+      "source_file": "src/client/Client.client.luau",
+      "source_location": "L1566",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_client_client_opendiplomacy",
+      "label": "openDiplomacy()",
+      "file_type": "code",
+      "source_file": "src/client/Client.client.luau",
+      "source_location": "L1657",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_detailview",
+      "label": "DetailView.luau",
+      "file_type": "code",
+      "source_file": "src/client/DetailView.luau",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_detailview_c255",
+      "label": "c255()",
+      "file_type": "code",
+      "source_file": "src/client/DetailView.luau",
+      "source_location": "L22",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_detailview_pack",
+      "label": "pack()",
+      "file_type": "code",
+      "source_file": "src/client/DetailView.luau",
+      "source_location": "L26",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_detailview_hash",
+      "label": "hash()",
+      "file_type": "code",
+      "source_file": "src/client/DetailView.luau",
+      "source_location": "L29",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_detailview_detailview_new",
+      "label": "DetailView.new()",
+      "file_type": "code",
+      "source_file": "src/client/DetailView.luau",
+      "source_location": "L34",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_detailview_detailview_drawtile",
+      "label": "DetailView:drawTile()",
+      "file_type": "code",
+      "source_file": "src/client/DetailView.luau",
+      "source_location": "L64",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_detailview_detailview_update",
+      "label": "DetailView:update()",
+      "file_type": "code",
+      "source_file": "src/client/DetailView.luau",
+      "source_location": "L202",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_detailview_detailview_reset",
+      "label": "DetailView:reset()",
+      "file_type": "code",
+      "source_file": "src/client/DetailView.luau",
+      "source_location": "L263",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_icons",
+      "label": "Icons.luau",
+      "file_type": "code",
+      "source_file": "src/client/Icons.luau",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_icons_box",
+      "label": "box()",
+      "file_type": "code",
+      "source_file": "src/client/Icons.luau",
+      "source_location": "L10",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_icons_icons_make",
+      "label": "Icons.make()",
+      "file_type": "code",
+      "source_file": "src/client/Icons.luau",
+      "source_location": "L28",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_mapview",
+      "label": "MapView.luau",
+      "file_type": "code",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_mapview_clamp255",
+      "label": "clamp255()",
+      "file_type": "code",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L16",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_mapview_pack",
+      "label": "pack()",
+      "file_type": "code",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L21",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_mapview_mapview_new",
+      "label": "MapView.new()",
+      "file_type": "code",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L25",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_mapview_mapview_attach",
+      "label": "MapView:attach()",
+      "file_type": "code",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L106",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_mapview_mapview_tilecolor",
+      "label": "MapView:tileColor()",
+      "file_type": "code",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L134",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_mapview_mapview_drawtile",
+      "label": "MapView:drawTile()",
+      "file_type": "code",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L148",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_mapview_mapview_markdirty",
+      "label": "MapView:markDirty()",
+      "file_type": "code",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L251",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_mapview_mapview_setowner",
+      "label": "MapView:setOwner()",
+      "file_type": "code",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L258",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_mapview_mapview_addrail",
+      "label": "MapView:addRail()",
+      "file_type": "code",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L275",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_mapview_mapview_setcolor",
+      "label": "MapView:setColor()",
+      "file_type": "code",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L289",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_mapview_mapview_repaintowners",
+      "label": "MapView:repaintOwners()",
+      "file_type": "code",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L298",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_mapview_mapview_loadowners",
+      "label": "MapView:loadOwners()",
+      "file_type": "code",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L310",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_mapview_mapview_redrawall",
+      "label": "MapView:redrawAll()",
+      "file_type": "code",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L317",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_mapview_mapview_buildrow",
+      "label": "MapView:buildRow()",
+      "file_type": "code",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L338",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_mapview_mapview_flush",
+      "label": "MapView:flush()",
+      "file_type": "code",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L380",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_nationmenu",
+      "label": "NationMenu.luau",
+      "file_type": "code",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_nationmenu_new",
+      "label": "new()",
+      "file_type": "code",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L15",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_nationmenu_corner",
+      "label": "corner()",
+      "file_type": "code",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L24",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_nationmenu_norm",
+      "label": "norm()",
+      "file_type": "code",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L36",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_nationmenu_nationmenu_new",
+      "label": "NationMenu.new()",
+      "file_type": "code",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L44",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_nationmenu_nationmenu_setvisible",
+      "label": "NationMenu:setVisible()",
+      "file_type": "code",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L173",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_nationmenu_nationmenu_isvisible",
+      "label": "NationMenu:isVisible()",
+      "file_type": "code",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L177",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_nationmenu_makerow",
+      "label": "makeRow()",
+      "file_type": "code",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L181",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_nationmenu_nationmenu_update",
+      "label": "NationMenu:update()",
+      "file_type": "code",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L236",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_nationmenu_nationmenu_refresh",
+      "label": "NationMenu:refresh()",
+      "file_type": "code",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L247",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_nationmenu_nationmenu_select",
+      "label": "NationMenu:select()",
+      "file_type": "code",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L285",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_nationmenu_nationmenu_refreshselection",
+      "label": "NationMenu:refreshSelection()",
+      "file_type": "code",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L293",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_panels",
+      "label": "Panels.luau",
+      "file_type": "code",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_panels_new",
+      "label": "new()",
+      "file_type": "code",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L20",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_panels_corner",
+      "label": "corner()",
+      "file_type": "code",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L28",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_panels_label",
+      "label": "label()",
+      "file_type": "code",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L31",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_panels_button",
+      "label": "button()",
+      "file_type": "code",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L38",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_panels_scroll",
+      "label": "scroll()",
+      "file_type": "code",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L59",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_panels_clear",
+      "label": "clear()",
+      "file_type": "code",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L76",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_panels_bar",
+      "label": "bar()",
+      "file_type": "code",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L83",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_panels_window",
+      "label": "window()",
+      "file_type": "code",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L95",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_panels_armiespanel",
+      "label": "armiesPanel()",
+      "file_type": "code",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L124",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_panels_diplomacypanel",
+      "label": "diplomacyPanel()",
+      "file_type": "code",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L264",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_panels_skillspanel",
+      "label": "skillsPanel()",
+      "file_type": "code",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L417",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_panels_marketpanel",
+      "label": "marketPanel()",
+      "file_type": "code",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L593",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_panels_politicspanel",
+      "label": "politicsPanel()",
+      "file_type": "code",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L725",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_panels_panels_new",
+      "label": "Panels.new()",
+      "file_type": "code",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L826",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_portraits",
+      "label": "Portraits.luau",
+      "file_type": "code",
+      "source_file": "src/client/Portraits.luau",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_portraits_box",
+      "label": "box()",
+      "file_type": "code",
+      "source_file": "src/client/Portraits.luau",
+      "source_location": "L15",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_portraits_pick",
+      "label": "pick()",
+      "file_type": "code",
+      "source_file": "src/client/Portraits.luau",
+      "source_location": "L31",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_client_portraits_portraits_make",
+      "label": "Portraits.make()",
+      "file_type": "code",
+      "source_file": "src/client/Portraits.luau",
+      "source_location": "L37",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_first_loading_client",
+      "label": "Loading.client.luau",
+      "file_type": "code",
+      "source_file": "src/first/Loading.client.luau",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "src_first_loading_client_new",
+      "label": "new()",
+      "file_type": "code",
+      "source_file": "src/first/Loading.client.luau",
+      "source_location": "L11",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_server_gameserver_server",
+      "label": "GameServer.server.luau",
+      "file_type": "code",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "src_server_gameserver_server_remote",
+      "label": "remote()",
+      "file_type": "code",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L19",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_server_gameserver_server_fullbuffer",
+      "label": "fullBuffer()",
+      "file_type": "code",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L44",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_server_gameserver_server_railsbuffer",
+      "label": "railsBuffer()",
+      "file_type": "code",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L56",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_server_gameserver_server_sendfull",
+      "label": "sendFull()",
+      "file_type": "code",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L64",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_server_gameserver_server_flushdelta",
+      "label": "flushDelta()",
+      "file_type": "code",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L73",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_server_gameserver_server_nationsmeta",
+      "label": "nationsMeta()",
+      "file_type": "code",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L95",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_server_gameserver_server_sendmeta",
+      "label": "sendMeta()",
+      "file_type": "code",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L111",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_server_gameserver_server_releasenation",
+      "label": "releaseNation()",
+      "file_type": "code",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L119",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_server_gameserver_server_newround",
+      "label": "newRound()",
+      "file_type": "code",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L130",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_server_gameserver_server_choosenation",
+      "label": "chooseNation()",
+      "file_type": "code",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L206",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_server_gameserver_server_num",
+      "label": "num()",
+      "file_type": "code",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L296",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_server_gameserver_server_str",
+      "label": "str()",
+      "file_type": "code",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L299",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_server_gameserver_server_publicstate",
+      "label": "publicState()",
+      "file_type": "code",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L365",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_server_gameserver_server_privatestate",
+      "label": "privateState()",
+      "file_type": "code",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L414",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_server_gameserver_server_broadcast",
+      "label": "broadcast()",
+      "file_type": "code",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L451",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_server_gameserver_server_corners",
+      "label": "corners()",
+      "file_type": "code",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L474",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_server_gameserver_server_civstate",
+      "label": "civState()",
+      "file_type": "code",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L493",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_civ",
+      "label": "Civ.luau",
+      "file_type": "code",
+      "source_file": "src/shared/Civ.luau",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_civ_civ_computebiomes",
+      "label": "Civ.computeBiomes()",
+      "file_type": "code",
+      "source_file": "src/shared/Civ.luau",
+      "source_location": "L14",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_civ_civ_install",
+      "label": "Civ.install()",
+      "file_type": "code",
+      "source_file": "src/shared/Civ.luau",
+      "source_location": "L42",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_civdata",
+      "label": "CivData.luau",
+      "file_type": "code",
+      "source_file": "src/shared/CivData.luau",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_civdata_d_describefx",
+      "label": "D.describeFx()",
+      "file_type": "code",
+      "source_file": "src/shared/CivData.luau",
+      "source_location": "L225",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_civdata_d_opposite",
+      "label": "D.opposite()",
+      "file_type": "code",
+      "source_file": "src/shared/CivData.luau",
+      "source_location": "L249",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_config",
+      "label": "Config.luau",
+      "file_type": "code",
+      "source_file": "src/shared/Config.luau",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim",
+      "label": "Sim.luau",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_makerng",
+      "label": "makeRng()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L9",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_new",
+      "label": "Sim.new()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L17",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_mod",
+      "label": "Sim:mod()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L53",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_giveback",
+      "label": "Sim:giveBack()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L59",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_assigncolors",
+      "label": "Sim:assignColors()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L377",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_canspawnat",
+      "label": "Sim:canSpawnAt()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L415",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_spawn",
+      "label": "Sim:spawn()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L436",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_randomspawn",
+      "label": "Sim:randomSpawn()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L475",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_neighborsof",
+      "label": "Sim:neighborsOf()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L486",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_borders",
+      "label": "Sim:borders()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L503",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_isprotected",
+      "label": "Sim:isProtected()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L515",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_attack",
+      "label": "Sim:attack()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L520",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_bordersonmass",
+      "label": "Sim:bordersOnMass()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L609",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_hascoast",
+      "label": "Sim:hasCoast()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L623",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_findsearoute",
+      "label": "Sim:findSeaRoute()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L633",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_landboat",
+      "label": "Sim:landBoat()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L701",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_stepboats",
+      "label": "Sim:stepBoats()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L743",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_boatxy",
+      "label": "Sim:boatXY()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L755",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_defensemult",
+      "label": "Sim:defenseMult()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L760",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_eliminate",
+      "label": "Sim:eliminate()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L779",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_stepattacks",
+      "label": "Sim:stepAttacks()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L808",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_buildcost",
+      "label": "Sim:buildCost()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L909",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_build",
+      "label": "Sim:build()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L919",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_missile",
+      "label": "Sim:missile()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L993",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_dist",
+      "label": "Sim:dist()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L1035",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_nearestbuilding",
+      "label": "Sim:nearestBuilding()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L1041",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_stepflights",
+      "label": "Sim:stepFlights()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L1055",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_flightxy",
+      "label": "Sim:flightXY()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L1066",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_landline",
+      "label": "Sim:landLine()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L1077",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_railpath",
+      "label": "Sim:railPath()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L1094",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_spawntrain",
+      "label": "Sim:spawnTrain()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L1135",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_steptrains",
+      "label": "Sim:stepTrains()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L1186",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_trainxy",
+      "label": "Sim:trainXY()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L1230",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_nearestoverseas",
+      "label": "Sim:nearestOverseas()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L1244",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_botthink",
+      "label": "Sim:botThink()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L1287",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_step",
+      "label": "Sim:step()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L1389",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_anchor",
+      "label": "Sim:anchor()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L1472",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_sim_sim_validate",
+      "label": "Sim:validate()",
+      "file_type": "code",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L1493",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "src_shared_worldmap",
+      "label": "WorldMap.luau",
+      "file_type": "code",
+      "source_file": "src/shared/WorldMap.luau",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "tools_make_pdf",
+      "label": "make_pdf.py",
+      "file_type": "code",
+      "source_file": "tools/make_pdf.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "tools_make_pdf_p",
+      "label": "p()",
+      "file_type": "code",
+      "source_file": "tools/make_pdf.py",
+      "source_location": "L30",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "tools_make_pdf_bullets",
+      "label": "bullets()",
+      "file_type": "code",
+      "source_file": "tools/make_pdf.py",
+      "source_location": "L34",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "tools_make_pdf_table",
+      "label": "table()",
+      "file_type": "code",
+      "source_file": "tools/make_pdf.py",
+      "source_location": "L38",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "tools_make_pdf_on_page",
+      "label": "on_page()",
+      "file_type": "code",
+      "source_file": "tools/make_pdf.py",
+      "source_location": "L56",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "tools_make_pdf_rationale_1",
+      "label": "Gera docs/Melhorias_Propostas.pdf (proposta de melhorias do Domínio Mundial).…",
+      "file_type": "rationale",
+      "source_file": "tools/make_pdf.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "tools_make_worldmap",
+      "label": "make_worldmap.py",
+      "file_type": "code",
+      "source_file": "tools/make_worldmap.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "tools_make_worldmap_proj",
+      "label": "proj()",
+      "file_type": "code",
+      "source_file": "tools/make_worldmap.py",
+      "source_location": "L34",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "tools_make_worldmap_q",
+      "label": "q()",
+      "file_type": "code",
+      "source_file": "tools/make_worldmap.py",
+      "source_location": "L69",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "tools_make_worldmap_rationale_1",
+      "label": "Gera src/shared/WorldMap.luau a partir do Natural Earth…",
+      "file_type": "rationale",
+      "source_file": "tools/make_worldmap.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "tools_render_test",
+      "label": "render_test.luau",
+      "file_type": "code",
+      "source_file": "tools/render_test.luau",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "tools_render_test_v2",
+      "label": "V2()",
+      "file_type": "code",
+      "source_file": "tools/render_test.luau",
+      "source_location": "L4",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "tools_render_test_img_writepixelsbuffer",
+      "label": "img:WritePixelsBuffer()",
+      "file_type": "code",
+      "source_file": "tools/render_test.luau",
+      "source_location": "L8",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "tools_render_test_img_destroy",
+      "label": "img:Destroy()",
+      "file_type": "code",
+      "source_file": "tools/render_test.luau",
+      "source_location": "L16",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "tools_run_render_test",
+      "label": "run_render_test.sh",
+      "file_type": "code",
+      "source_file": "tools/run_render_test.sh",
+      "source_location": "L1",
+      "metadata": {
+        "language": "bash",
+        "kind": "file"
+      },
+      "_origin": "ast"
+    },
+    {
+      "id": "tools_run_render_test_sh__entry",
+      "label": "run_render_test.sh script",
+      "file_type": "code",
+      "source_file": "tools/run_render_test.sh",
+      "source_location": "L1",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_entrypoint"
+      },
+      "_origin": "ast"
+    },
+    {
+      "id": "tools_run_tests",
+      "label": "run_tests.sh",
+      "file_type": "code",
+      "source_file": "tools/run_tests.sh",
+      "source_location": "L1",
+      "metadata": {
+        "language": "bash",
+        "kind": "file"
+      },
+      "_origin": "ast"
+    },
+    {
+      "id": "tools_run_tests_sh__entry",
+      "label": "run_tests.sh script",
+      "file_type": "code",
+      "source_file": "tools/run_tests.sh",
+      "source_location": "L1",
+      "metadata": {
+        "language": "bash",
+        "kind": "bash_entrypoint"
+      },
+      "_origin": "ast"
+    },
+    {
+      "id": "tools_sim_test",
+      "label": "sim_test.luau",
+      "file_type": "code",
+      "source_file": "tools/sim_test.luau",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "tools_sim_test_runfor",
+      "label": "runFor()",
+      "file_type": "code",
+      "source_file": "tools/sim_test.luau",
+      "source_location": "L79",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "tools_sim_test_tryboat",
+      "label": "tryBoat()",
+      "file_type": "code",
+      "source_file": "tools/sim_test.luau",
+      "source_location": "L302",
+      "_callable": true,
+      "_origin": "ast"
+    }
+  ],
+  "edges": [
+    {
+      "source": "src_client_client_client",
+      "target": "src_client_client_client_loadstep",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Client.client.luau",
+      "source_location": "L12",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_client_client",
+      "target": "shared_waitforchild",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/client/Client.client.luau",
+      "source_location": "19",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_client_client",
+      "target": "shared_waitforchild",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/client/Client.client.luau",
+      "source_location": "20",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_client_client",
+      "target": "shared_waitforchild",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/client/Client.client.luau",
+      "source_location": "21",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_client_client",
+      "target": "script_parent_waitforchild",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/client/Client.client.luau",
+      "source_location": "22",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_client_client",
+      "target": "script_parent_waitforchild",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/client/Client.client.luau",
+      "source_location": "23",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_client_client",
+      "target": "script_parent_waitforchild",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/client/Client.client.luau",
+      "source_location": "24",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_client_client",
+      "target": "script_parent_waitforchild",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/client/Client.client.luau",
+      "source_location": "25",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_client_client",
+      "target": "script_parent_waitforchild",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/client/Client.client.luau",
+      "source_location": "26",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_client_client",
+      "target": "shared_waitforchild",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/client/Client.client.luau",
+      "source_location": "27",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_client_client",
+      "target": "shared_waitforchild",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/client/Client.client.luau",
+      "source_location": "28",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_client_client",
+      "target": "script_parent_waitforchild",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/client/Client.client.luau",
+      "source_location": "39",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_client_client",
+      "target": "src_client_client_client_updatearmycard",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Client.client.luau",
+      "source_location": "L1402",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_client_client",
+      "target": "src_client_client_client_charcard",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Client.client.luau",
+      "source_location": "L1457",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_client_client",
+      "target": "src_client_client_client_updatecharacters",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Client.client.luau",
+      "source_location": "L1472",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_client_client",
+      "target": "src_client_client_client_drawroute",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Client.client.luau",
+      "source_location": "L1566",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_client_client",
+      "target": "src_client_client_client_opendiplomacy",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Client.client.luau",
+      "source_location": "L1657",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_client_client_updatecharacters",
+      "target": "src_client_client_client_charcard",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Client.client.luau",
+      "source_location": "L1493",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_detailview",
+      "target": "src_client_detailview_c255",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/DetailView.luau",
+      "source_location": "L22",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_detailview",
+      "target": "src_client_detailview_pack",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/DetailView.luau",
+      "source_location": "L26",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_detailview",
+      "target": "src_client_detailview_hash",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/DetailView.luau",
+      "source_location": "L29",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_detailview",
+      "target": "src_client_detailview_detailview_new",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/DetailView.luau",
+      "source_location": "L34",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_detailview",
+      "target": "src_client_detailview_detailview_drawtile",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/DetailView.luau",
+      "source_location": "L64",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_detailview",
+      "target": "src_client_detailview_detailview_update",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/DetailView.luau",
+      "source_location": "L202",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_detailview",
+      "target": "src_client_detailview_detailview_reset",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/DetailView.luau",
+      "source_location": "L263",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_detailview_pack",
+      "target": "src_client_detailview_c255",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/DetailView.luau",
+      "source_location": "L27",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_detailview_detailview_drawtile",
+      "target": "src_client_detailview_pack",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/DetailView.luau",
+      "source_location": "L83",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_icons",
+      "target": "src_client_icons_box",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Icons.luau",
+      "source_location": "L10",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_icons",
+      "target": "src_client_icons_icons_make",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Icons.luau",
+      "source_location": "L28",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_icons_icons_make",
+      "target": "src_client_icons_box",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Icons.luau",
+      "source_location": "L48",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_mapview",
+      "target": "src_client_mapview_clamp255",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L16",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_mapview",
+      "target": "src_client_mapview_pack",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L21",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_mapview",
+      "target": "src_client_mapview_mapview_new",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L25",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_mapview",
+      "target": "src_client_mapview_mapview_attach",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L106",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_mapview",
+      "target": "src_client_mapview_mapview_tilecolor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L134",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_mapview",
+      "target": "src_client_mapview_mapview_drawtile",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L148",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_mapview",
+      "target": "src_client_mapview_mapview_markdirty",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L251",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_mapview",
+      "target": "src_client_mapview_mapview_setowner",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L258",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_mapview",
+      "target": "src_client_mapview_mapview_addrail",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L275",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_mapview",
+      "target": "src_client_mapview_mapview_setcolor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L289",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_mapview",
+      "target": "src_client_mapview_mapview_repaintowners",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L298",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_mapview",
+      "target": "src_client_mapview_mapview_loadowners",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L310",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_mapview",
+      "target": "src_client_mapview_mapview_redrawall",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L317",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_mapview",
+      "target": "src_client_mapview_mapview_buildrow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L338",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_mapview",
+      "target": "src_client_mapview_mapview_flush",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L380",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_mapview_pack",
+      "target": "src_client_mapview_clamp255",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L22",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_mapview_mapview_drawtile",
+      "target": "src_client_mapview_pack",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L173",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_mapview_mapview_buildrow",
+      "target": "src_client_mapview_clamp255",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/MapView.luau",
+      "source_location": "L366",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_nationmenu",
+      "target": "src_client_nationmenu_new",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_nationmenu",
+      "target": "src_client_nationmenu_corner",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L24",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_nationmenu",
+      "target": "src_client_nationmenu_norm",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L36",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_nationmenu",
+      "target": "src_client_nationmenu_nationmenu_new",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L44",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_nationmenu",
+      "target": "src_client_nationmenu_nationmenu_setvisible",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L173",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_nationmenu",
+      "target": "src_client_nationmenu_nationmenu_isvisible",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L177",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_nationmenu",
+      "target": "src_client_nationmenu_makerow",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L181",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_nationmenu",
+      "target": "src_client_nationmenu_nationmenu_update",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L236",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_nationmenu",
+      "target": "src_client_nationmenu_nationmenu_refresh",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L247",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_nationmenu",
+      "target": "src_client_nationmenu_nationmenu_select",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L285",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_nationmenu",
+      "target": "src_client_nationmenu_nationmenu_refreshselection",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L293",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_nationmenu_corner",
+      "target": "src_client_nationmenu_new",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L25",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_nationmenu_nationmenu_new",
+      "target": "src_client_nationmenu_new",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L53",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_nationmenu_nationmenu_new",
+      "target": "src_client_nationmenu_corner",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L63",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_nationmenu_nationmenu_new",
+      "target": "src_client_nationmenu_norm",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L105",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_nationmenu_makerow",
+      "target": "src_client_nationmenu_new",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L182",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_nationmenu_makerow",
+      "target": "src_client_nationmenu_corner",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L189",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_nationmenu_nationmenu_refresh",
+      "target": "src_client_nationmenu_makerow",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L259",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_nationmenu_nationmenu_refresh",
+      "target": "src_client_nationmenu_norm",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/NationMenu.luau",
+      "source_location": "L261",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels",
+      "target": "replicatedstorage_waitforchild",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/client/Panels.luau",
+      "source_location": "5",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels",
+      "target": "replicatedstorage_waitforchild",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/client/Panels.luau",
+      "source_location": "6",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels",
+      "target": "src_client_panels_new",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L20",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels",
+      "target": "src_client_panels_corner",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L28",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels",
+      "target": "src_client_panels_label",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L31",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels",
+      "target": "src_client_panels_button",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L38",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels",
+      "target": "src_client_panels_scroll",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L59",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels",
+      "target": "src_client_panels_clear",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L76",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels",
+      "target": "src_client_panels_bar",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L83",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels",
+      "target": "src_client_panels_window",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L95",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels",
+      "target": "src_client_panels_armiespanel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L124",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels",
+      "target": "src_client_panels_diplomacypanel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L264",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels",
+      "target": "src_client_panels_skillspanel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L417",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels",
+      "target": "src_client_panels_marketpanel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L593",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels",
+      "target": "src_client_panels_politicspanel",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L725",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels",
+      "target": "src_client_panels_panels_new",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L826",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_corner",
+      "target": "src_client_panels_new",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L29",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_label",
+      "target": "src_client_panels_new",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L32",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_button",
+      "target": "src_client_panels_new",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L39",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_button",
+      "target": "src_client_panels_corner",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L51",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_scroll",
+      "target": "src_client_panels_new",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L60",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_bar",
+      "target": "src_client_panels_new",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L84",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_bar",
+      "target": "src_client_panels_corner",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L88",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_window",
+      "target": "src_client_panels_new",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L96",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_window",
+      "target": "src_client_panels_corner",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L107",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_window",
+      "target": "src_client_panels_label",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L114",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_window",
+      "target": "src_client_panels_button",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L116",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_armiespanel",
+      "target": "src_client_panels_window",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L125",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_armiespanel",
+      "target": "src_client_panels_new",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L126",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_armiespanel",
+      "target": "src_client_panels_label",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L128",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_armiespanel",
+      "target": "src_client_panels_scroll",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L129",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_armiespanel",
+      "target": "src_client_panels_button",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L154",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_diplomacypanel",
+      "target": "src_client_panels_window",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L265",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_diplomacypanel",
+      "target": "src_client_panels_new",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L266",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_diplomacypanel",
+      "target": "src_client_panels_corner",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L272",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_diplomacypanel",
+      "target": "src_client_panels_scroll",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L274",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_skillspanel",
+      "target": "src_client_panels_window",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L418",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_skillspanel",
+      "target": "src_client_panels_new",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L419",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_skillspanel",
+      "target": "src_client_panels_corner",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L423",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_skillspanel",
+      "target": "src_client_panels_label",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L427",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_skillspanel",
+      "target": "src_client_panels_button",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L430",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_marketpanel",
+      "target": "src_client_panels_window",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L594",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_marketpanel",
+      "target": "src_client_panels_new",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L595",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_marketpanel",
+      "target": "src_client_panels_corner",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L597",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_marketpanel",
+      "target": "src_client_panels_label",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L601",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_marketpanel",
+      "target": "src_client_panels_button",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L637",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_marketpanel",
+      "target": "src_client_panels_scroll",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L658",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_politicspanel",
+      "target": "src_client_panels_window",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L726",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_politicspanel",
+      "target": "src_client_panels_new",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L727",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_politicspanel",
+      "target": "src_client_panels_corner",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L730",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_politicspanel",
+      "target": "src_client_panels_scroll",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L731",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_politicspanel",
+      "target": "src_client_panels_label",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L732",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_panels_new",
+      "target": "src_client_panels_armiespanel",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L828",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_panels_new",
+      "target": "src_client_panels_diplomacypanel",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L829",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_panels_new",
+      "target": "src_client_panels_skillspanel",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L830",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_panels_new",
+      "target": "src_client_panels_marketpanel",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L831",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_panels_panels_new",
+      "target": "src_client_panels_politicspanel",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Panels.luau",
+      "source_location": "L832",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_portraits",
+      "target": "src_client_portraits_box",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Portraits.luau",
+      "source_location": "L15",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_portraits",
+      "target": "src_client_portraits_pick",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Portraits.luau",
+      "source_location": "L31",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_portraits",
+      "target": "src_client_portraits_portraits_make",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Portraits.luau",
+      "source_location": "L37",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_portraits_portraits_make",
+      "target": "src_client_portraits_pick",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Portraits.luau",
+      "source_location": "L53",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_portraits_portraits_make",
+      "target": "src_client_portraits_box",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/client/Portraits.luau",
+      "source_location": "L59",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_first_loading_client",
+      "target": "src_first_loading_client_new",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/first/Loading.client.luau",
+      "source_location": "L11",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server",
+      "target": "shared_waitforchild",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "8",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server",
+      "target": "shared_waitforchild",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "9",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server",
+      "target": "shared_waitforchild",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "10",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server",
+      "target": "shared_waitforchild",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "11",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server",
+      "target": "shared_waitforchild",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "12",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server",
+      "target": "src_server_gameserver_server_remote",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L19",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server",
+      "target": "src_server_gameserver_server_fullbuffer",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L44",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server",
+      "target": "src_server_gameserver_server_railsbuffer",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L56",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server",
+      "target": "src_server_gameserver_server_sendfull",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L64",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server",
+      "target": "src_server_gameserver_server_flushdelta",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L73",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server",
+      "target": "src_server_gameserver_server_nationsmeta",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L95",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server",
+      "target": "src_server_gameserver_server_sendmeta",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L111",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server",
+      "target": "src_server_gameserver_server_releasenation",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L119",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server",
+      "target": "src_server_gameserver_server_newround",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L130",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server",
+      "target": "src_server_gameserver_server_choosenation",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L206",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server",
+      "target": "src_server_gameserver_server_num",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L296",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server",
+      "target": "src_server_gameserver_server_str",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L299",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server",
+      "target": "src_server_gameserver_server_publicstate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L365",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server",
+      "target": "src_server_gameserver_server_privatestate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L414",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server",
+      "target": "src_server_gameserver_server_broadcast",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L451",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server",
+      "target": "src_server_gameserver_server_corners",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L474",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server",
+      "target": "src_server_gameserver_server_civstate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L493",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server_sendfull",
+      "target": "src_server_gameserver_server_fullbuffer",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L65",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server_sendfull",
+      "target": "src_server_gameserver_server_railsbuffer",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L70",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server_flushdelta",
+      "target": "src_server_gameserver_server_railsbuffer",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L75",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server_sendmeta",
+      "target": "src_server_gameserver_server_nationsmeta",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L113",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server_newround",
+      "target": "src_server_gameserver_server_sendmeta",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L183",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server_newround",
+      "target": "src_server_gameserver_server_sendfull",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L184",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server_choosenation",
+      "target": "src_server_gameserver_server_releasenation",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L219",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server_choosenation",
+      "target": "src_server_gameserver_server_sendmeta",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L229",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server_broadcast",
+      "target": "src_server_gameserver_server_publicstate",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L452",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server_broadcast",
+      "target": "src_server_gameserver_server_privatestate",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L468",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server_civstate",
+      "target": "src_server_gameserver_server_corners",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L541",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_civ",
+      "target": "src_shared_civ_civ_computebiomes",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Civ.luau",
+      "source_location": "L14",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_civ",
+      "target": "src_shared_civ_civ_install",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Civ.luau",
+      "source_location": "L42",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_civdata",
+      "target": "src_shared_civdata_d_describefx",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/CivData.luau",
+      "source_location": "L225",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_civdata",
+      "target": "src_shared_civdata_d_opposite",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/CivData.luau",
+      "source_location": "L249",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_makerng",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L9",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_new",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L17",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_mod",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L53",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_giveback",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L59",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_assigncolors",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L377",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_canspawnat",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L415",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_spawn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L436",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_randomspawn",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L475",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_neighborsof",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L486",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_borders",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L503",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_isprotected",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L515",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_attack",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L520",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_bordersonmass",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L609",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_hascoast",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L623",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_findsearoute",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L633",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_landboat",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L701",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_stepboats",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L743",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_boatxy",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L755",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_defensemult",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L760",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_eliminate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L779",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_stepattacks",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L808",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_buildcost",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L909",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_build",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L919",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_missile",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L993",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_dist",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L1035",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_nearestbuilding",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L1041",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_stepflights",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L1055",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_flightxy",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L1066",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_landline",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L1077",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_railpath",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L1094",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_spawntrain",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L1135",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_steptrains",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L1186",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_trainxy",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L1230",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_nearestoverseas",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L1244",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_botthink",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L1287",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_step",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L1389",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_anchor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L1472",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim",
+      "target": "src_shared_sim_sim_validate",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L1493",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_shared_sim_sim_new",
+      "target": "src_shared_sim_makerng",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "src/shared/Sim.luau",
+      "source_location": "L24",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tools_make_pdf",
+      "target": "os",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/make_pdf.py",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tools_make_pdf",
+      "target": "reportlab_lib",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/make_pdf.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tools_make_pdf",
+      "target": "reportlab_lib_pagesizes",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/make_pdf.py",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tools_make_pdf",
+      "target": "reportlab_lib_styles",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/make_pdf.py",
+      "source_location": "L6",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tools_make_pdf",
+      "target": "reportlab_lib_units",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/make_pdf.py",
+      "source_location": "L7",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tools_make_pdf",
+      "target": "reportlab_platypus",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/make_pdf.py",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tools_make_pdf",
+      "target": "tools_make_pdf_p",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/make_pdf.py",
+      "source_location": "L30",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tools_make_pdf",
+      "target": "tools_make_pdf_bullets",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/make_pdf.py",
+      "source_location": "L34",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tools_make_pdf",
+      "target": "tools_make_pdf_table",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/make_pdf.py",
+      "source_location": "L38",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tools_make_pdf",
+      "target": "tools_make_pdf_on_page",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/make_pdf.py",
+      "source_location": "L56",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tools_make_pdf_rationale_1",
+      "target": "tools_make_pdf",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/make_pdf.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tools_make_worldmap",
+      "target": "json",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/make_worldmap.py",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tools_make_worldmap",
+      "target": "os",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/make_worldmap.py",
+      "source_location": "L3",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tools_make_worldmap",
+      "target": "collections",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/make_worldmap.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tools_make_worldmap",
+      "target": "pil",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/make_worldmap.py",
+      "source_location": "L5",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tools_make_worldmap",
+      "target": "tools_make_worldmap_proj",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/make_worldmap.py",
+      "source_location": "L34",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tools_make_worldmap",
+      "target": "tools_make_worldmap_q",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/make_worldmap.py",
+      "source_location": "L69",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tools_make_worldmap_rationale_1",
+      "target": "tools_make_worldmap",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/make_worldmap.py",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tools_render_test",
+      "target": "tools_render_test_v2",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/render_test.luau",
+      "source_location": "L4",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tools_render_test",
+      "target": "tools_render_test_img_writepixelsbuffer",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/render_test.luau",
+      "source_location": "L8",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tools_render_test",
+      "target": "tools_render_test_img_destroy",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/render_test.luau",
+      "source_location": "L16",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tools_run_render_test",
+      "target": "tools_run_render_test_sh__entry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/run_render_test.sh",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tools_run_tests",
+      "target": "tools_run_tests_sh__entry",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/run_tests.sh",
+      "source_location": "L1",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tools_sim_test",
+      "target": "tools_sim_test_runfor",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/sim_test.luau",
+      "source_location": "L79",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "tools_sim_test",
+      "target": "tools_sim_test_tryboat",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "tools/sim_test.luau",
+      "source_location": "L302",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_client_client_updatearmycard",
+      "target": "src_client_panels_label",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/client/Client.client.luau",
+      "source_location": "L1422",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_client_client_charcard",
+      "target": "src_client_panels_label",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/client/Client.client.luau",
+      "source_location": "L1464",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_client_client_client_updatecharacters",
+      "target": "src_client_portraits_portraits_make",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/client/Client.client.luau",
+      "source_location": "L1518",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "src_server_gameserver_server_newround",
+      "target": "src_shared_sim_sim_new",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "src/server/GameServer.server.luau",
+      "source_location": "L132",
+      "weight": 1.0,
+      "_origin": "ast"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "failed_sources": [
+    "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\default.project.json"
+  ]
+}

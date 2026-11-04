@@ -57,6 +57,7 @@ local W, H = geo.W, geo.H
 local state = nil
 local me = nil
 local meAt = 0
+local menu -- NationMenu, declarado cedo para a notificacao poder resolver confirmacoes
 local nationsById = {}
 local pctIndex = Config.DEFAULT_PCT_INDEX
 local buildMode: string? = nil
@@ -420,7 +421,12 @@ local function toast(text, kind)
 		end
 	end)
 end
-Notify.OnClientEvent:Connect(toast)
+Notify.OnClientEvent:Connect(function(text, kind)
+	toast(text, kind)
+	if menu and menu:isConfirming() and kind == "error" then
+		menu:resolveConfirm(false, text)
+	end
+end)
 
 ---------------------------------------------------------------- botões
 local function refreshPct()
@@ -886,7 +892,6 @@ MapDelta.OnClientEvent:Connect(function(round, buf)
 end)
 
 ---------------------------------------------------------------- ações
-local menu -- NationMenu (criado mais abaixo)
 local armyMode = nil -- { id, name } quando o jogador escolhe o alvo de um exército
 local function act(m: Vector2)
 	if not state then
@@ -898,7 +903,7 @@ local function act(m: Vector2)
 	end
 	if menu and menu:isVisible() then
 		local o = view.owner[geo:idx(x, y)]
-		if o and o ~= 0 then
+		if o and o ~= 0 and menu:canSelect(o) then
 			menu:select(o)
 			ring(x, y, GOLD, 4, 0.5)
 		end
@@ -1292,8 +1297,17 @@ local function focusNation(id)
 	applyView()
 end
 
-menu = NationMenu.new(gui, fmt, function(id)
-	Action:FireServer("choose", id, 0)
+local nationGui = new("ScreenGui", {
+	Name = "NationSelection",
+	ResetOnSpawn = false,
+	IgnoreGuiInset = true,
+	DisplayOrder = 20,
+	ZIndexBehavior = Enum.ZIndexBehavior.Sibling,
+}, playerGui)
+menu = NationMenu.new(nationGui, fmt, function(id)
+	if menu:setConfirming(id) then
+		Action:FireServer("choose", id, 0)
+	end
 end, focusNation)
 
 StateEv.OnClientEvent:Connect(function(s)
@@ -1315,9 +1329,12 @@ StateEv.OnClientEvent:Connect(function(s)
 	state = s
 	me = s.me
 	meAt = os.clock()
+	if menu:isConfirming() and me and me.id == menu.pending then
+		menu:resolveConfirm(true)
+	end
 
-	-- menu de nações: na fase de escolha, ou quando não há nação viva
-	local needMenu = s.phase == "select" or not me or not me.alive
+	-- Depois da confirmacao o jogador entra no HUD; eliminados voltam ao fluxo de entrada.
+	local needMenu = not me or not me.alive
 	if s.phase == "end" then
 		needMenu = false
 	end
@@ -1327,7 +1344,9 @@ StateEv.OnClientEvent:Connect(function(s)
 	menu:update(list, s.land, phaseText)
 	if me and me.id ~= hadNation then
 		hadNation = me.id
-		menu:select(me.id)
+		if menu:isVisible() then
+			menu:select(me.id)
+		end
 		task.defer(focusNation, me.id)
 	elseif not me then
 		hadNation = nil

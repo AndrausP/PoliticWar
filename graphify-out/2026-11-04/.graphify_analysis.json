@@ -1,0 +1,403 @@
+{
+  "communities": {
+    "0": [
+      "src_shared_sim",
+      "src_shared_sim_makerng",
+      "src_shared_sim_sim_anchor",
+      "src_shared_sim_sim_assigncolors",
+      "src_shared_sim_sim_attack",
+      "src_shared_sim_sim_boatxy",
+      "src_shared_sim_sim_borders",
+      "src_shared_sim_sim_bordersonmass",
+      "src_shared_sim_sim_botthink",
+      "src_shared_sim_sim_build",
+      "src_shared_sim_sim_buildcost",
+      "src_shared_sim_sim_canspawnat",
+      "src_shared_sim_sim_defensemult",
+      "src_shared_sim_sim_dist",
+      "src_shared_sim_sim_eliminate",
+      "src_shared_sim_sim_findsearoute",
+      "src_shared_sim_sim_flightxy",
+      "src_shared_sim_sim_giveback",
+      "src_shared_sim_sim_hascoast",
+      "src_shared_sim_sim_isprotected",
+      "src_shared_sim_sim_landboat",
+      "src_shared_sim_sim_landline",
+      "src_shared_sim_sim_missile",
+      "src_shared_sim_sim_mod",
+      "src_shared_sim_sim_nearestbuilding",
+      "src_shared_sim_sim_nearestoverseas",
+      "src_shared_sim_sim_neighborsof",
+      "src_shared_sim_sim_new",
+      "src_shared_sim_sim_railpath",
+      "src_shared_sim_sim_randomspawn",
+      "src_shared_sim_sim_spawn",
+      "src_shared_sim_sim_spawntrain",
+      "src_shared_sim_sim_step",
+      "src_shared_sim_sim_stepattacks",
+      "src_shared_sim_sim_stepboats",
+      "src_shared_sim_sim_stepflights",
+      "src_shared_sim_sim_steptrains",
+      "src_shared_sim_sim_trainxy",
+      "src_shared_sim_sim_validate"
+    ],
+    "1": [
+      "docs_melhorias_propostas_acessibilidade_e_modo_celular",
+      "docs_melhorias_propostas_escalonamento_da_ia",
+      "docs_melhorias_propostas_estabilidade_e_validacao",
+      "docs_melhorias_propostas_monetizacao_sem_pagar_para_vencer",
+      "docs_melhorias_propostas_painel_de_depuracao",
+      "docs_melhorias_propostas_perfil_persistente",
+      "docs_melhorias_propostas_prontidao_para_publicacao",
+      "docs_melhorias_propostas_registro_de_erros",
+      "docs_melhorias_propostas_roteiro_em_cinco_fases",
+      "docs_melhorias_propostas_sincronizacao_delta",
+      "docs_melhorias_propostas_temporadas_e_ranking",
+      "docs_melhorias_propostas_teste_multijogador_no_studio",
+      "docs_melhorias_propostas_testes_de_interface_e_carga",
+      "docs_melhorias_propostas_tutorial_guiado",
+      "readme_editableimage",
+      "readme_game_server",
+      "readme_interface_cliente",
+      "readme_simulacao_pura",
+      "readme_testes_headless"
+    ],
+    "2": [
+      "src_server_gameserver_server",
+      "src_server_gameserver_server_broadcast",
+      "src_server_gameserver_server_choosenation",
+      "src_server_gameserver_server_civstate",
+      "src_server_gameserver_server_corners",
+      "src_server_gameserver_server_flushdelta",
+      "src_server_gameserver_server_fullbuffer",
+      "src_server_gameserver_server_nationsmeta",
+      "src_server_gameserver_server_newround",
+      "src_server_gameserver_server_num",
+      "src_server_gameserver_server_privatestate",
+      "src_server_gameserver_server_publicstate",
+      "src_server_gameserver_server_railsbuffer",
+      "src_server_gameserver_server_releasenation",
+      "src_server_gameserver_server_remote",
+      "src_server_gameserver_server_sendfull",
+      "src_server_gameserver_server_sendmeta",
+      "src_server_gameserver_server_str"
+    ],
+    "3": [
+      "docs_melhorias_propostas_blocos_de_alianca",
+      "docs_melhorias_propostas_contratos_de_fornecimento",
+      "docs_melhorias_propostas_equilibrio_assimetrico",
+      "docs_melhorias_propostas_revolucao_jogavel",
+      "docs_melhorias_propostas_suprimento_militar",
+      "readme_arvores_de_pesquisa_ideologicas",
+      "readme_diplomacia_e_rotas_comerciais",
+      "readme_dominio_mundial",
+      "readme_economia_e_mercado_mundial",
+      "readme_guerra_por_frentes",
+      "readme_leis_e_parlamento",
+      "readme_mapa_mundi_real",
+      "readme_natural_earth",
+      "readme_roblox",
+      "readme_rojo_luau",
+      "readme_trens_e_trilhos"
+    ],
+    "4": [
+      "src_client_mapview",
+      "src_client_mapview_clamp255",
+      "src_client_mapview_mapview_addrail",
+      "src_client_mapview_mapview_attach",
+      "src_client_mapview_mapview_buildrow",
+      "src_client_mapview_mapview_drawtile",
+      "src_client_mapview_mapview_flush",
+      "src_client_mapview_mapview_loadowners",
+      "src_client_mapview_mapview_markdirty",
+      "src_client_mapview_mapview_new",
+      "src_client_mapview_mapview_redrawall",
+      "src_client_mapview_mapview_repaintowners",
+      "src_client_mapview_mapview_setcolor",
+      "src_client_mapview_mapview_setowner",
+      "src_client_mapview_mapview_tilecolor",
+      "src_client_mapview_pack"
+    ],
+    "5": [
+      "src_client_panels",
+      "src_client_panels_armiespanel",
+      "src_client_panels_bar",
+      "src_client_panels_button",
+      "src_client_panels_clear",
+      "src_client_panels_corner",
+      "src_client_panels_diplomacypanel",
+      "src_client_panels_label",
+      "src_client_panels_marketpanel",
+      "src_client_panels_new",
+      "src_client_panels_panels_new",
+      "src_client_panels_politicspanel",
+      "src_client_panels_scroll",
+      "src_client_panels_skillspanel",
+      "src_client_panels_window"
+    ],
+    "6": [
+      "src_client_nationmenu",
+      "src_client_nationmenu_corner",
+      "src_client_nationmenu_makerow",
+      "src_client_nationmenu_nationmenu_isvisible",
+      "src_client_nationmenu_nationmenu_new",
+      "src_client_nationmenu_nationmenu_refresh",
+      "src_client_nationmenu_nationmenu_refreshselection",
+      "src_client_nationmenu_nationmenu_select",
+      "src_client_nationmenu_nationmenu_setvisible",
+      "src_client_nationmenu_nationmenu_update",
+      "src_client_nationmenu_new",
+      "src_client_nationmenu_norm"
+    ],
+    "7": [
+      "src_client_client_client",
+      "src_client_client_client_charcard",
+      "src_client_client_client_drawroute",
+      "src_client_client_client_loadstep",
+      "src_client_client_client_opendiplomacy",
+      "src_client_client_client_updatearmycard",
+      "src_client_client_client_updatecharacters",
+      "src_client_portraits",
+      "src_client_portraits_box",
+      "src_client_portraits_pick",
+      "src_client_portraits_portraits_make"
+    ],
+    "8": [
+      "src_client_detailview",
+      "src_client_detailview_c255",
+      "src_client_detailview_detailview_drawtile",
+      "src_client_detailview_detailview_new",
+      "src_client_detailview_detailview_reset",
+      "src_client_detailview_detailview_update",
+      "src_client_detailview_hash",
+      "src_client_detailview_pack"
+    ],
+    "9": [
+      "tools_make_pdf",
+      "tools_make_pdf_bullets",
+      "tools_make_pdf_on_page",
+      "tools_make_pdf_p",
+      "tools_make_pdf_rationale_1",
+      "tools_make_pdf_table"
+    ],
+    "10": [
+      "tools_make_worldmap",
+      "tools_make_worldmap_proj",
+      "tools_make_worldmap_q",
+      "tools_make_worldmap_rationale_1"
+    ],
+    "11": [
+      "tools_render_test",
+      "tools_render_test_img_destroy",
+      "tools_render_test_img_writepixelsbuffer",
+      "tools_render_test_v2"
+    ],
+    "12": [
+      "src_client_icons",
+      "src_client_icons_box",
+      "src_client_icons_icons_make"
+    ],
+    "13": [
+      "src_shared_civ",
+      "src_shared_civ_civ_computebiomes",
+      "src_shared_civ_civ_install"
+    ],
+    "14": [
+      "src_shared_civdata",
+      "src_shared_civdata_d_describefx",
+      "src_shared_civdata_d_opposite"
+    ],
+    "15": [
+      "tools_sim_test",
+      "tools_sim_test_runfor",
+      "tools_sim_test_tryboat"
+    ],
+    "16": [
+      "src_first_loading_client",
+      "src_first_loading_client_new"
+    ],
+    "17": [
+      "tools_run_render_test",
+      "tools_run_render_test_sh__entry"
+    ],
+    "18": [
+      "tools_run_tests",
+      "tools_run_tests_sh__entry"
+    ],
+    "19": [
+      "src_shared_config"
+    ],
+    "20": [
+      "src_shared_worldmap"
+    ]
+  },
+  "cohesion": {
+    "0": 0.05263157894736842,
+    "1": 0.1111111111111111,
+    "2": 0.1830065359477124,
+    "3": 0.13333333333333333,
+    "4": 0.15,
+    "5": 0.5238095238095238,
+    "6": 0.2878787878787879,
+    "7": 0.23636363636363636,
+    "8": 0.32142857142857145,
+    "9": 0.3333333333333333,
+    "10": 0.5,
+    "11": 0.5,
+    "12": 1.0,
+    "13": 0.6666666666666666,
+    "14": 0.6666666666666666,
+    "15": 0.6666666666666666,
+    "16": 1.0,
+    "17": 1.0,
+    "18": 1.0,
+    "19": 1.0,
+    "20": 1.0
+  },
+  "gods": [
+    {
+      "id": "src_client_panels_new",
+      "label": "new()",
+      "degree": 12
+    },
+    {
+      "id": "src_client_panels_window",
+      "label": "window()",
+      "degree": 10
+    },
+    {
+      "id": "src_client_panels_corner",
+      "label": "corner()",
+      "degree": 9
+    },
+    {
+      "id": "src_client_panels_label",
+      "label": "label()",
+      "degree": 9
+    },
+    {
+      "id": "src_client_panels_marketpanel",
+      "label": "marketPanel()",
+      "degree": 8
+    },
+    {
+      "id": "readme_dominio_mundial",
+      "label": "Domínio Mundial (PoliticWar)",
+      "degree": 8
+    },
+    {
+      "id": "src_client_panels_button",
+      "label": "button()",
+      "degree": 7
+    },
+    {
+      "id": "src_client_panels_armiespanel",
+      "label": "armiesPanel()",
+      "degree": 7
+    },
+    {
+      "id": "src_client_panels_skillspanel",
+      "label": "skillsPanel()",
+      "degree": 7
+    },
+    {
+      "id": "src_client_panels_politicspanel",
+      "label": "politicsPanel()",
+      "degree": 7
+    }
+  ],
+  "surprises": [
+    {
+      "source": "Testes automatizados de interface e carga",
+      "target": "Testes headless da simulação e renderização",
+      "source_files": [
+        "docs/Melhorias_Propostas.pdf",
+        "README.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "semantically_similar_to",
+      "why": "inferred connection - not explicitly stated in source; crosses file types (doc ↔ paper); connects across different repos/directories; semantically similar concepts with no structural link"
+    },
+    {
+      "source": "Prontidão para publicação e retenção",
+      "target": "Domínio Mundial (PoliticWar)",
+      "source_files": [
+        "docs/Melhorias_Propostas.pdf",
+        "README.md"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "rationale_for",
+      "why": "crosses file types (doc ↔ paper); connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "Revolução jogável como guerra civil",
+      "target": "Leis votadas pelo parlamento",
+      "source_files": [
+        "docs/Melhorias_Propostas.pdf",
+        "README.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "conceptually_related_to",
+      "why": "inferred connection - not explicitly stated in source; crosses file types (doc ↔ paper); connects across different repos/directories"
+    },
+    {
+      "source": "IA escalonada em vários ticks",
+      "target": "Simulação pura (Sim)",
+      "source_files": [
+        "docs/Melhorias_Propostas.pdf",
+        "README.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "rationale_for",
+      "why": "inferred connection - not explicitly stated in source; crosses file types (doc ↔ paper); connects across different repos/directories"
+    },
+    {
+      "source": "Sincronização de rede por deltas",
+      "target": "GameServer",
+      "source_files": [
+        "docs/Melhorias_Propostas.pdf",
+        "README.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "conceptually_related_to",
+      "why": "inferred connection - not explicitly stated in source; crosses file types (doc ↔ paper); connects across different repos/directories"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `Sim.new()` connect `Community 0` to `Community 2`?",
+      "why": "High betweenness centrality (0.039) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `newRound()` connect `Community 2` to `Community 0`?",
+      "why": "High betweenness centrality (0.038) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `Domínio Mundial (PoliticWar)` connect `Community 3` to `Community 1`?",
+      "why": "High betweenness centrality (0.022) - this node is a cross-community bridge."
+    },
+    {
+      "type": "verify_inferred",
+      "question": "Are the 2 inferred relationships involving `label()` (e.g. with `charCard()` and `updateArmyCard()`) actually correct?",
+      "why": "`label()` has 2 INFERRED edges - model-reasoned connections that need verification."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `run_render_test.sh script`, `run_tests.sh script`, `Roblox` to the rest of the system?",
+      "why": "18 weakly-connected nodes found - possible documentation gaps or missing edges."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 0` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.05263157894736842 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 1` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.1111111111111111 - nodes in this community are weakly interconnected."
+    }
+  ]
+}

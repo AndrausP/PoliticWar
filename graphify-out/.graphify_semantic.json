@@ -1,0 +1,799 @@
+{
+  "nodes": [
+    {
+      "id": "readme_dominio_mundial",
+      "label": "Domínio Mundial (PoliticWar)",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "title and overview",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_roblox",
+      "label": "Roblox",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "overview",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_rojo_luau",
+      "label": "Rojo + Luau Toolchain",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "overview and Rodar",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_natural_earth",
+      "label": "Natural Earth",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "feature list",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_mapa_mundi_real",
+      "label": "Mapa-múndi real com 179 países",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "feature list",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_guerra_por_frentes",
+      "label": "Guerra por frentes",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "feature list",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_trens_e_trilhos",
+      "label": "Trens com trilhos",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "feature list",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_economia_e_mercado_mundial",
+      "label": "Economia de cinco recursos e mercado mundial",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "feature list",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_leis_e_parlamento",
+      "label": "Leis votadas pelo parlamento",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "feature list",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_diplomacia_e_rotas_comerciais",
+      "label": "Diplomacia e rotas de comércio",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "feature list",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_arvores_de_pesquisa_ideologicas",
+      "label": "Árvores de pesquisa ideológicas",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "feature list",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_simulacao_pura",
+      "label": "Simulação pura (Sim)",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "Estrutura/src/shared",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_game_server",
+      "label": "GameServer",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "Estrutura/src/server",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_interface_cliente",
+      "label": "Interface cliente de mapa e HUD",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "Estrutura/src/client",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_testes_headless",
+      "label": "Testes headless da simulação e renderização",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "Testes",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "readme_editableimage",
+      "label": "EditableImage",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "Rodar",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "docs_melhorias_propostas_prontidao_para_publicacao",
+      "label": "Prontidão para publicação e retenção",
+      "file_type": "rationale",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 1, Resumo",
+      "source_url": null,
+      "captured_at": null,
+      "author": "Domínio Mundial",
+      "contributor": null
+    },
+    {
+      "id": "docs_melhorias_propostas_estabilidade_e_validacao",
+      "label": "Estabilidade e validação antes da expansão",
+      "file_type": "rationale",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 1, section 1",
+      "source_url": null,
+      "captured_at": null,
+      "author": "Domínio Mundial",
+      "contributor": null
+    },
+    {
+      "id": "docs_melhorias_propostas_teste_multijogador_no_studio",
+      "label": "Teste multijogador no Studio",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 1, section 1",
+      "source_url": null,
+      "captured_at": null,
+      "author": "Domínio Mundial",
+      "contributor": null
+    },
+    {
+      "id": "docs_melhorias_propostas_painel_de_depuracao",
+      "label": "Painel de depuração do dono",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 1, section 1",
+      "source_url": null,
+      "captured_at": null,
+      "author": "Domínio Mundial",
+      "contributor": null
+    },
+    {
+      "id": "docs_melhorias_propostas_registro_de_erros",
+      "label": "Registro de erros para o dono",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 1, section 1",
+      "source_url": null,
+      "captured_at": null,
+      "author": "Domínio Mundial",
+      "contributor": null
+    },
+    {
+      "id": "docs_melhorias_propostas_sincronizacao_delta",
+      "label": "Sincronização de rede por deltas",
+      "file_type": "rationale",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "pages 1 and 3, sections 1 and 6",
+      "source_url": null,
+      "captured_at": null,
+      "author": "Domínio Mundial",
+      "contributor": null
+    },
+    {
+      "id": "docs_melhorias_propostas_suprimento_militar",
+      "label": "Suprimento militar dependente de cidades e ferrovias",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 2, section 2.1",
+      "source_url": null,
+      "captured_at": null,
+      "author": "Domínio Mundial",
+      "contributor": null
+    },
+    {
+      "id": "docs_melhorias_propostas_contratos_de_fornecimento",
+      "label": "Contratos de fornecimento entre países",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 2, section 2.2",
+      "source_url": null,
+      "captured_at": null,
+      "author": "Domínio Mundial",
+      "contributor": null
+    },
+    {
+      "id": "docs_melhorias_propostas_revolucao_jogavel",
+      "label": "Revolução jogável como guerra civil",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 2, section 2.3",
+      "source_url": null,
+      "captured_at": null,
+      "author": "Domínio Mundial",
+      "contributor": null
+    },
+    {
+      "id": "docs_melhorias_propostas_equilibrio_assimetrico",
+      "label": "Equilíbrio assimétrico entre países grandes e pequenos",
+      "file_type": "rationale",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 2, section 2.4",
+      "source_url": null,
+      "captured_at": null,
+      "author": "Domínio Mundial",
+      "contributor": null
+    },
+    {
+      "id": "docs_melhorias_propostas_perfil_persistente",
+      "label": "Perfil persistente em DataStore",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 3, section 3",
+      "source_url": null,
+      "captured_at": null,
+      "author": "Domínio Mundial",
+      "contributor": null
+    },
+    {
+      "id": "docs_melhorias_propostas_temporadas_e_ranking",
+      "label": "Temporadas mensais e ranking global",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 3, section 3",
+      "source_url": null,
+      "captured_at": null,
+      "author": "Domínio Mundial",
+      "contributor": null
+    },
+    {
+      "id": "docs_melhorias_propostas_blocos_de_alianca",
+      "label": "Blocos de aliança com vitória compartilhada",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 3, section 4",
+      "source_url": null,
+      "captured_at": null,
+      "author": "Domínio Mundial",
+      "contributor": null
+    },
+    {
+      "id": "docs_melhorias_propostas_tutorial_guiado",
+      "label": "Tutorial guiado nos primeiros três minutos",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 3, section 5",
+      "source_url": null,
+      "captured_at": null,
+      "author": "Domínio Mundial",
+      "contributor": null
+    },
+    {
+      "id": "docs_melhorias_propostas_acessibilidade_e_modo_celular",
+      "label": "Acessibilidade e modo celular",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 3, section 5",
+      "source_url": null,
+      "captured_at": null,
+      "author": "Domínio Mundial",
+      "contributor": null
+    },
+    {
+      "id": "docs_melhorias_propostas_escalonamento_da_ia",
+      "label": "IA escalonada em vários ticks",
+      "file_type": "rationale",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 3, section 6",
+      "source_url": null,
+      "captured_at": null,
+      "author": "Domínio Mundial",
+      "contributor": null
+    },
+    {
+      "id": "docs_melhorias_propostas_testes_de_interface_e_carga",
+      "label": "Testes automatizados de interface e carga",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 3, section 6",
+      "source_url": null,
+      "captured_at": null,
+      "author": "Domínio Mundial",
+      "contributor": null
+    },
+    {
+      "id": "docs_melhorias_propostas_monetizacao_sem_pagar_para_vencer",
+      "label": "Monetização sem pagar para vencer",
+      "file_type": "rationale",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "pages 3-4, section 7",
+      "source_url": null,
+      "captured_at": null,
+      "author": "Domínio Mundial",
+      "contributor": null
+    },
+    {
+      "id": "docs_melhorias_propostas_roteiro_em_cinco_fases",
+      "label": "Roteiro em cinco fases",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 4, section 8",
+      "source_url": null,
+      "captured_at": null,
+      "author": "Domínio Mundial",
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "readme_dominio_mundial",
+      "target": "readme_roblox",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "overview",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_dominio_mundial",
+      "target": "readme_rojo_luau",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "overview and Rodar",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_mapa_mundi_real",
+      "target": "readme_natural_earth",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "feature list",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_dominio_mundial",
+      "target": "readme_mapa_mundi_real",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "feature list",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_dominio_mundial",
+      "target": "readme_guerra_por_frentes",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "feature list",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_guerra_por_frentes",
+      "target": "readme_trens_e_trilhos",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "feature list",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_dominio_mundial",
+      "target": "readme_economia_e_mercado_mundial",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "feature list",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_economia_e_mercado_mundial",
+      "target": "readme_diplomacia_e_rotas_comerciais",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "feature list",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_dominio_mundial",
+      "target": "readme_leis_e_parlamento",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "feature list",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_dominio_mundial",
+      "target": "readme_arvores_de_pesquisa_ideologicas",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "feature list",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_game_server",
+      "target": "readme_simulacao_pura",
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "Estrutura",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_game_server",
+      "target": "readme_interface_cliente",
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "Estrutura",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_testes_headless",
+      "target": "readme_simulacao_pura",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "Testes",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_interface_cliente",
+      "target": "readme_editableimage",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md",
+      "source_location": "Rodar and Estrutura",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_melhorias_propostas_prontidao_para_publicacao",
+      "target": "readme_dominio_mundial",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 1, Resumo",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_melhorias_propostas_estabilidade_e_validacao",
+      "target": "docs_melhorias_propostas_prontidao_para_publicacao",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 1, section 1",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_melhorias_propostas_teste_multijogador_no_studio",
+      "target": "docs_melhorias_propostas_estabilidade_e_validacao",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 1, section 1",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_melhorias_propostas_painel_de_depuracao",
+      "target": "docs_melhorias_propostas_estabilidade_e_validacao",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 1, section 1",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_melhorias_propostas_registro_de_erros",
+      "target": "docs_melhorias_propostas_estabilidade_e_validacao",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 1, section 1",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_melhorias_propostas_sincronizacao_delta",
+      "target": "docs_melhorias_propostas_estabilidade_e_validacao",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 1, section 1",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_melhorias_propostas_sincronizacao_delta",
+      "target": "readme_game_server",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 3, section 6",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_melhorias_propostas_suprimento_militar",
+      "target": "readme_trens_e_trilhos",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 2, section 2.1",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_melhorias_propostas_suprimento_militar",
+      "target": "readme_guerra_por_frentes",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 2, section 2.1",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_melhorias_propostas_contratos_de_fornecimento",
+      "target": "readme_economia_e_mercado_mundial",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 2, section 2.2",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_melhorias_propostas_revolucao_jogavel",
+      "target": "readme_leis_e_parlamento",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 2, section 2.3",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_melhorias_propostas_equilibrio_assimetrico",
+      "target": "readme_mapa_mundi_real",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 2, section 2.4",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_melhorias_propostas_perfil_persistente",
+      "target": "docs_melhorias_propostas_prontidao_para_publicacao",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 3, section 3",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_melhorias_propostas_temporadas_e_ranking",
+      "target": "docs_melhorias_propostas_perfil_persistente",
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 3, section 3",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_melhorias_propostas_blocos_de_alianca",
+      "target": "readme_diplomacia_e_rotas_comerciais",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 3, section 4",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_melhorias_propostas_tutorial_guiado",
+      "target": "readme_interface_cliente",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 3, section 5",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_melhorias_propostas_acessibilidade_e_modo_celular",
+      "target": "readme_interface_cliente",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 3, section 5",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_melhorias_propostas_escalonamento_da_ia",
+      "target": "readme_simulacao_pura",
+      "relation": "rationale_for",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 3, section 6",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_melhorias_propostas_testes_de_interface_e_carga",
+      "target": "readme_testes_headless",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 3, section 6",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_melhorias_propostas_sincronizacao_delta",
+      "target": "docs_melhorias_propostas_escalonamento_da_ia",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 3, section 6",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_melhorias_propostas_monetizacao_sem_pagar_para_vencer",
+      "target": "docs_melhorias_propostas_prontidao_para_publicacao",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "pages 3-4, section 7",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_melhorias_propostas_roteiro_em_cinco_fases",
+      "target": "docs_melhorias_propostas_prontidao_para_publicacao",
+      "relation": "conceptually_related_to",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf",
+      "source_location": "page 4, section 8",
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "nucleo_de_simulacao_estrategica",
+      "label": "Núcleo de simulação estratégica",
+      "nodes": [
+        "readme_mapa_mundi_real",
+        "readme_guerra_por_frentes",
+        "readme_economia_e_mercado_mundial",
+        "readme_leis_e_parlamento",
+        "readme_diplomacia_e_rotas_comerciais",
+        "readme_arvores_de_pesquisa_ideologicas"
+      ],
+      "relation": "form",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\README.md"
+    },
+    {
+      "id": "fluxo_de_estabilizacao",
+      "label": "Fluxo de estabilização e validação",
+      "nodes": [
+        "docs_melhorias_propostas_teste_multijogador_no_studio",
+        "docs_melhorias_propostas_painel_de_depuracao",
+        "docs_melhorias_propostas_registro_de_erros",
+        "docs_melhorias_propostas_sincronizacao_delta"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf"
+    },
+    {
+      "id": "estrategia_de_retencao",
+      "label": "Estratégia de retenção e progressão",
+      "nodes": [
+        "docs_melhorias_propostas_perfil_persistente",
+        "docs_melhorias_propostas_temporadas_e_ranking",
+        "docs_melhorias_propostas_tutorial_guiado",
+        "docs_melhorias_propostas_monetizacao_sem_pagar_para_vencer"
+      ],
+      "relation": "form",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\AndrausFelipeRibeiro\\Desktop\\PoliticWar\\PoliticWar\\docs\\Melhorias_Propostas.pdf"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

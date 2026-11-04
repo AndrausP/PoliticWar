@@ -4,6 +4,7 @@
 -- exércitos com generais, antiaéreo e tempo de construção.
 -- Uso: Civ.install(Sim) uma vez; depois sim:civInit() logo após setupCountries().
 local D = if script then require(script.Parent:WaitForChild("CivData")) else CivData -- CivData: injetado no pacote de testes
+local NP = if script then require(script.Parent:WaitForChild("NationProfiles")) else NationProfiles -- opcional em bundles legados
 
 local Civ = {}
 Civ.Data = D
@@ -76,7 +77,8 @@ function Civ.install(Sim)
 			n.pop = math.max(0.05, (world.pops and world.pops[cid]) or 1)
 			local gdp = (world.gdps and world.gdps[cid]) or 10
 			n.gold = self.cfg.START_GOLD + math.min(60000, gdp * 3)
-			n.gov = D.START_COM[n.name] and "com" or (self.random() < 0.12 and "fas" or "cap")
+			local profile = NP and NP.get(n.name)
+			n.gov = profile and profile.government.key or (D.START_COM[n.name] and "com" or (self.random() < 0.12 and "fas" or "cap"))
 			n.happy = 60
 			n.happyParts = {}
 			n.influence = 20
@@ -123,6 +125,9 @@ function Civ.install(Sim)
 			for k, v in fx do
 				m[k] = (m[k] or 0) + v
 			end
+		end
+		if NP then
+			add(NP.effects(n.name))
 		end
 		for id in n.skills do
 			add(D.SKILLS[id].fx)
@@ -1148,7 +1153,7 @@ function Civ.install(Sim)
 		end
 		-- população
 		local g = n.short.food and -0.0005 or 0.00025 * (1 + mod(n, "popGrowth"))
-		n.pop = math.max(0.01, n.pop * (1 + g * dt))
+		n.pop = math.max(0.01, n.pop * (1 + g * dt) + mod(n, "popFlat") * dt / 1000000) -- popFlat: habitantes por segundo (pop em milhoes)
 		-- felicidade
 		n.warLoss = (n.warLoss or 0) * 0.99
 		local war = math.min(20, n.warLoss * 0.04)
@@ -1175,8 +1180,8 @@ function Civ.install(Sim)
 		else
 			n.unrest = 0
 		end
-		n.influence = math.min(300, n.influence + (0.2 + n.happy / 500) * (1 + mod(n, "influence")) * dt)
-		n.rp += (0.5 + n.pop * 0.004 + n.counts.city * 0.3) * math.max(0.1, 1 + mod(n, "research")) * dt
+		n.influence = math.min(300, n.influence + ((0.2 + n.happy / 500) * (1 + mod(n, "influence")) + mod(n, "influenceFlat")) * dt)
+		n.rp += (0.5 + n.pop * 0.004 + n.counts.city * 0.3) * math.max(0.1, 1 + mod(n, "research")) * dt + mod(n, "rpFlat") * dt
 	end
 
 	-- IA: pesquisa, leis e diplomacia entre bots

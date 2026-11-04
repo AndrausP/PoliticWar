@@ -17,6 +17,13 @@ Config.BOT_NAVAL_RANGE = 90 -- alcance da busca de desembarque dos bots
 -- Rodada (segundos)
 Config.TICK = 0.1
 Config.SELECT_PHASE = 30 -- tempo para escolher a nação antes da partida
+Config.NATION_SEARCH_DURATION = 1.4 -- transição visual antes da seleção
+Config.NATION_CONFIRM_TIMEOUT = 6 -- tempo até liberar nova tentativa na interface
+Config.NATION_UI_SOUNDS = {
+	hover = { id = "rbxassetid://12221990", volume = 0.18, playbackSpeed = 1.15, cooldown = 0.08 },
+	select = { id = "rbxassetid://12222200", volume = 0.28, playbackSpeed = 1.00 },
+	confirm = { id = "rbxassetid://12221944", volume = 0.36, playbackSpeed = 1.05 },
+}
 Config.PROTECTION = 45 -- preparação: dá para construir, mas ninguém ataca
 Config.ROUND_MAX = 30 * 60
 Config.END_PHASE = 12

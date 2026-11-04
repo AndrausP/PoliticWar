@@ -115,4 +115,85 @@ function Portraits.make(parent, o)
 	return root
 end
 
+local function profileColor(value, fallback)
+	if typeof(value) == "Color3" then
+		return value
+	end
+	if type(value) == "table" then
+		return Color3.fromRGB(value[1] or value.r or 90, value[2] or value.g or 100, value[3] or value.b or 110)
+	end
+	return fallback
+end
+
+-- Avatar de corpo inteiro com proporcoes blocadas inspiradas no Roblox.
+-- Retorna CanvasGroup para permitir transicoes atomicas no NationEntrance.
+function Portraits.makeLeader(parent, profile)
+	local ok, result = pcall(function()
+		return require(script.Parent:WaitForChild("Leader3D")).make(parent, profile)
+	end)
+	if ok and result then
+		return result
+	end
+	warn("[Portraits] busto 3D indisponivel, usando 2D:", result)
+	return Portraits.makeLeader2D(parent, profile)
+end
+
+function Portraits.makeLeader2D(parent, profile)
+	local leader = profile.leader or {}
+	local palette = profile.palette or {}
+	local accent = profileColor(palette.accent, Color3.fromRGB(80, 160, 150))
+	local suit = profileColor(leader.suit, profileColor(palette.primary, Color3.fromRGB(64, 72, 82)))
+	local z = leader.z or 84
+	local mood = leader.mood
+	if type(mood) ~= "number" then
+		mood = ({ calm = 0.35, firm = 0, focused = 0.1, stern = -0.45, precise = 0.05 })[mood] or 0.15
+	end
+
+	local root = Instance.new("CanvasGroup")
+	root.Name = "LeaderAvatar"
+	root.AnchorPoint = Vector2.new(0.5, 0.5)
+	root.Position = UDim2.fromScale(0.5, 0.54)
+	root.Size = UDim2.fromScale(0.58, 0.76)
+	root.BackgroundTransparency = 1
+	root.GroupTransparency = 0
+	root.ZIndex = z
+	root.Parent = parent
+
+	-- sombra, pernas e torso em blocos largos.
+	local shadow = box(root, 0.20, 0.91, 0.60, 0.055, Color3.fromRGB(3, 5, 8), 0.5, z)
+	shadow.BackgroundTransparency = 0.45
+	box(root, 0.34, 0.69, 0.14, 0.27, suit:Lerp(Color3.new(0, 0, 0), 0.25), 0.12, z + 1)
+	box(root, 0.52, 0.69, 0.14, 0.27, suit:Lerp(Color3.new(0, 0, 0), 0.25), 0.12, z + 1)
+	box(root, 0.24, 0.42, 0.52, 0.36, suit, 0.08, z + 2)
+	box(root, 0.12, 0.45, 0.15, 0.34, suit:Lerp(Color3.new(0, 0, 0), 0.08), 0.16, z + 1)
+	box(root, 0.73, 0.45, 0.15, 0.34, suit:Lerp(Color3.new(0, 0, 0), 0.08), 0.16, z + 1)
+
+	-- gola, gravata/insignia e barra de cor nacional.
+	box(root, 0.40, 0.43, 0.20, 0.15, Color3.fromRGB(232, 235, 239), nil, z + 3)
+	box(root, 0.475, 0.48, 0.05, 0.18, accent, 0.12, z + 4)
+	box(root, 0.29, 0.68, 0.42, 0.025, accent, 0.25, z + 4)
+	if leader.military then
+		box(root, 0.30, 0.51, 0.09, 0.04, Color3.fromRGB(225, 190, 65), 0.25, z + 5)
+		box(root, 0.61, 0.45, 0.12, 0.035, Color3.fromRGB(225, 190, 65), 0.12, z + 5)
+	end
+
+	local headHolder = Instance.new("Frame")
+	headHolder.Name = "Head"
+	headHolder.Position = UDim2.fromScale(0.32, 0.04)
+	headHolder.Size = UDim2.fromScale(0.36, 0.40)
+	headHolder.BackgroundTransparency = 1
+	headHolder.ZIndex = z + 4
+	headHolder.Parent = root
+	Portraits.make(headHolder, {
+		seed = leader.seed or 1,
+		suit = suit,
+		hat = leader.hat or "none",
+		mood = mood,
+		military = leader.military == true,
+		z = z + 4,
+	})
+
+	return root
+end
+
 return Portraits
